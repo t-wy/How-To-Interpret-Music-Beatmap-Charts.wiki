@@ -3,6 +3,7 @@ Welcome to the How-To-Interpret-Music-Beatmap-Fumen wiki!
 Here are the current file formats included:<br>
 
 # Music File
+## Binary Format
 MIDI File<br>
 More to be added soon...<br>
 
