@@ -1,4 +1,4 @@
-Welcome to the How-To-Interpret-Music-Beatmap-Fumen wiki!
+Welcome to the How To Interpret Music/Beatmap/Fumen wiki!
 
 Here are the current file formats included:<br>
 
