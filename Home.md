@@ -1,0 +1,19 @@
+Welcome to the How-To-Interpret-Music-Beatmap-Fumen wiki!
+
+Here are the current file formats included:<br>
+
+# Music File
+MIDI File<br>
+More to be added soon...<br>
+
+# Beatmap File
+## Text Format
+Osu!<br>
+スクフェス （LLSIF・SIF。Lovelive! School Idol Festival）<br>
+デレステ （Deresute・CGSS。Idolm@ster Cinderella Girls Starlight Stage)<br>
+Deemo<br>
+More to be added soon...<br>
+
+## Binary Format
+Taiko no Tatsujin （太鼓の達人）(NDS)<br>
+More to be added soon...<br>
