@@ -16,5 +16,5 @@ Deemo<br>
 More to be added soon...<br>
 
 ## Binary Format
-Taiko no Tatsujin （太鼓の達人）(NDS)<br>
+[Taiko no Tatsujin （太鼓の達人）(NDS)](Reading-Taiko-no-Tatsujin-NDS-Fumen)<br>
 More to be added soon...<br>
