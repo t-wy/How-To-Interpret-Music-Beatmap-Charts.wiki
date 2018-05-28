@@ -45,4 +45,43 @@ The file name is composed of some parts.<br>
 The first 16 bytes are headers.
 Each set of 140 bytes afterwards describes each bar of the map.
 Each set 16 bytes further afterwards describes every note in the map.
-## Headers
+Unless specified, the values below are in Little Endian (the most significant figure comes after the less one)
+## Header
+The Header (16 Bytes) is composed of these things, telling about the numbers involved in this sheet.<br>
+`<bar_count><offset><size><unknown>`<br>
+`<bar_count>` (4 Bytes): specifying the number of bars.<br>
+`<offset>` (4 Bytes): specifying the location where the notes record part start.<br>
+`<size>` (4 Bytes): specifying the number of notes in the notes record.<br>
+`<unknown>` (4 Bytes): unknown.<br>
+## Bars
+Each bar (140 Bytes) consists of simple details with pointers specifying the location where the notes are.<br>
+`<time1><bpm><flag1><flag2><4_byte><flag3><20_byte><time3><offset><note_count><flag4><60_byte>`<br>
+`<time1>`,`<time2>`,`<time3>` (4 Bytes): may be useful in calculating the time.<br>
+`<flag1>`,`<flag2>`,`<flag3>`,`<flag4>` (4 Bytes): may be useful in controlling the effects and split parts.<br>
+'<bpm>'  (4 Bytes, the 4th to 7th Byte): The tempo (in BPM) of the bar in float (single), should keep the same in each bar if the tempo has not been changed throughout the song.
+'<offset>'  (4 Bytes, the 68th to 71th Byte): specifying the location where the notes in this bar start.<br>
+'<note_count>'  (4 Bytes, the 72th to 76th Byte): specifying the number of notes in the bar.<br>
+## Notes
+Following bars, each notes (16 Bytes) has detail about a single note.
+`<id><offset><amount><time>`<br>
+`<id>` (4 Bytes): specifying the type of notes (see ref1 below)<br>
+`<offset>` (4 Bytes, in big-endian): specifying the actual time of the notes in the bar, where a bar is represented in 30000000_16<br>
+`<amount>` (4 Bytes, should use unsigned integer to store): specifying how many times a note has to be hit (for rendas)<br>
+`<time>` (4 Bytes): unknown, should be somehow related to the time limit of rendas<br>
+# References
+## Ref1: Note id:
+`1`: Small Red, with Don (ドン) as the text below it.<br>
+`2`: Small Red, with Do (ド) as the text below it.<br>
+`3`: Small Red, with Ko (コ) as the text below it (usually found in the middle note in triplets).<br>
+`4`: Small Blue, with Kat (カッ) as the text below it.<br>
+`5`: Small Blue, with Ka (カ) as the text below it.<br>
+`6`: Small Yellow (Renda), with Renda~~ (連打〜〜) as the text below it.<br>
+`7`: Big Red, with Don (ドン) as the text below it.<br>
+`8`: Big Blue, with Kat (カッ) as the text below it.<br>
+`9`: Big Yellow (Renda), with Renda~~ (連打〜〜) as the text below it.<br>
+`A(10)`: Fuusen (Balloon), with Fuusen (ふうせん) as the text below it.<br>
+`B(11)`: Big Red, with Don (ドン) as the text below it.<br>
+`C(12)`: Imorenda, with Imorenda (イモ連打) as the text below it.<br>
+`D(13)`: Big Blue, with Kat (カッ) as the text below it.<br>
+`E(14)`: Currently not found.<br>
+`F(15)`: Currently not found.<br>
