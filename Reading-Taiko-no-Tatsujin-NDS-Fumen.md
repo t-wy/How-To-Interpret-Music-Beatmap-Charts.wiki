@@ -46,6 +46,7 @@ The first 16 bytes are headers.
 Each set of 140 bytes afterwards describes each bar of the map.
 Each set 16 bytes further afterwards describes every note in the map.
 Unless specified, the values below are in Little Endian (the most significant figure comes after the less one)
+Some basic ideas come from [here](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/).<br>
 ## Header
 The Header (16 Bytes) is composed of these things, telling about the numbers involved in this sheet.<br>
 `<bar_count><offset><size><unknown>`<br>
