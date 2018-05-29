@@ -49,19 +49,19 @@ Unless specified, the values below are in Little Endian (the most significant fi
 Some basic ideas come from [here](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/).<br>
 ## Header
 The Header (16 Bytes) is composed of these things, telling about the numbers involved in this sheet.<br>
-`<bar_count><offset><size><unknown>`<br>
+`<bar_count><offset><size><split>`<br>
 `<bar_count>` (4 Bytes): specifying the number of bars.<br>
 `<offset>` (4 Bytes): specifying the location where the notes record part start.<br>
 `<size>` (4 Bytes): specifying the number of notes in the notes record.<br>
-`<unknown>` (4 Bytes): unknown.<br>
+`<split>` (4 Bytes): specifying if split fumen exist.<br>
 ## Bars
 Each bar (140 Bytes) consists of simple details with pointers specifying the location where the notes are.<br>
-`<time1><bpm><flag1><flag2><4_byte><flag3><20_byte><time3><offset><note_count><flag4><60_byte>`<br>
-`<time1>`,`<time2>`,`<time3>` (4 Bytes): may be useful in calculating the time.<br>
-`<flag1>`,`<flag2>`,`<flag3>`,`<flag4>` (4 Bytes): may be useful in controlling the effects and split parts.<br>
-`<bpm>`  (4 Bytes, the 4th to 7th Byte): The tempo (in BPM) of the bar in float (single), should keep the same in each bar if the tempo has not been changed throughout the song.<br>
-`<offset>`  (4 Bytes, the 68th to 71th Byte): specifying the location where the notes in this bar start.<br>
-`<note_count>`  (4 Bytes, the 72th to 76th Byte): specifying the number of notes in the bar.<br>
+`<p0><p1><p2>...<p33><p34>`<br>
+`<p0>` (4 Bytes): the start time of the bar.<br>
+`<p1>`  (4 Bytes, the 4th to 7th Byte): The tempo (in BPM) of the bar in float (single), should keep the same in each bar 
+`<p3>`  (4 Bytes, the 12th to 15th Byte): If that bar is in go-go-time.<br>
+`<p17>`  (4 Bytes, the 68th to 71th Byte): specifying the location where the notes in this bar start.<br>
+`<p18>`  (4 Bytes, the 72th to 76th Byte): specifying the number of notes in the bar.<br>
 ## Notes
 Following bars, each notes (16 Bytes) has detail about a single note.
 `<id><offset><amount><time>`<br>
