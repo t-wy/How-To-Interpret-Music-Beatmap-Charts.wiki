@@ -67,7 +67,7 @@ Each bar (140 Bytes) consists of simple details with pointers specifying the loc
 `<p11>~<p16>`: scroll rate (NDS machine use scroll times bpm as the overall moving speed, while other machine only use the bpm) (the order comes as (1P fuutsu, 1P kurouto, 1P tatsujin, 2P fuutsu, 2P kurouto, 2P tatsujin))<br>
 `<p17>~<p34>`: split into 6 tracks as `<t1>~<t6>`, each track contains 3 parts representing in the order same as the above (scroll rate): <br>
 `<note_offset><note_count><note_left>`<br>
-`<note_offset>`: specifying the location where the notes in this bar start. (As 1 note occupies 16 bytes (see below), the actual position can be calculated as <offset>(in the header) + 16 * <note_offset>)<br>
+`<note_offset>`: specifying the location where the notes in this bar start. (As 1 note occupies 16 bytes (see below), the actual position can be calculated as `<offset>(in the header) + 16 * <note_offset>`)<br>
 `<note_offset>`: specifying the number of notes in the bar.<br>
 `<note_left>`: specifying the number of notes left in this track.<br>
 
@@ -75,7 +75,8 @@ Each bar (140 Bytes) consists of simple details with pointers specifying the loc
 Following bars, each notes (16 Bytes) has detail about a single note.
 `<id><offset><amount><time>`<br>
 `<id>` (4 Bytes): specifying the type of notes (see ref1 below)<br>
-`<offset>` (4 Bytes): specifying the actual time of the notes in the bar, should be no more than 48 (4 beats), the actual time = <the actual starttime of the bar> + 5000 * <offset> / <bpm of the bar><br>
+`<offset>` (4 Bytes): specifying the actual time of the notes in the bar, should be no more than 48 (4 beats),<br>
+the actual time can be calculated as `<the actual starttime of the bar> + 5000 * <offset> / <bpm of the bar>`<br>
 `<amount>` (4 Bytes, should use unsigned integer to store): specifying how many times a note has to be hit (for rendas)<br>
 `<time>` (4 Bytes): Record the time limit of a slider note (rendas) (in ms)<br>
 # References
