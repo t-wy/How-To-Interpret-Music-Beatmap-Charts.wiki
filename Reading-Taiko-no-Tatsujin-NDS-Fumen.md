@@ -24,6 +24,14 @@ Just use a simple NDS extraction tool to obtain the files. The fumens are stored
 A simple NDS extraction tool can extract the files, but there is a further "DATA.000" files storing all the useful information. So the tool cannot be used to obtain the fumens. To fully extract the data, you can use 
 [this](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/rom_tool).<br>
 The fumens are stored in "**data.000\fumen**" (sht files (without extension))
+# How to obtain the music
+## ドロロン one
+Just use a simple NDS extraction tool to obtain the files. The fumens are stored in "**data\Sound**" (.dsb files)
+## Others
+A simple NDS extraction tool can extract the files, but there is a further "DATA.000" files storing all the useful information. So the tool cannot be used to obtain the fumens. To fully extract the data, you can also use 
+[this](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/rom_tool).<br>
+The fumens are stored in "**data.000\siren**" (s14 extension)<br>
+As the extension and the folder name suggests, the music is in Siren14 codec. To convert the file to common wav file, you can use [this](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/taiko_music).
 # How to read the fumen
 They are binary files, storing the information of the timings of each note.
 ## File name
