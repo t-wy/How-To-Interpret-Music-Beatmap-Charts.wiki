@@ -7,10 +7,17 @@
 -- [How to obtain the fumen](#how-to-obtain-the-fumen)<br>
 ---- [ドロロン one](#ドロロン-one)<br>
 ---- [Others](#others)<br>
+-- [How to obtain the music](#how-to-obtain-the-music)<br>
+---- [ドロロン one-](#ドロロン-one-)<br>
+---- [Others-](#others-)<br>
 -- [How to read the fumen](#how-to-read-the-fumen)<br>
 ---- [File name](#file-name)<br>
 ---- [File format](#file-format)<br>
 ---- [Headers](#headers)<br>
+---- [Bars](#bars)<br>
+---- [Notes](#notes)<br>
+-- [References](#references)<br>
+---- [Ref1: Note id](#ref1-note-id)<br>
 # Background Information
 There is a total of 4 Available NDS ROMs till now (21/4/2018), and they are listed below:
 * 太鼓の達人DS タッチでドコドン！ (Taiko no Tatsujin DS - Touch de Dokodon!) (ID=1235)
@@ -25,9 +32,9 @@ A simple NDS extraction tool can extract the files, but there is a further "DATA
 [this](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/rom_tool).<br>
 The fumens are stored in "**data.000\fumen**" (sht files (without extension))
 # How to obtain the music
-## ドロロン one
+## ドロロン one-
 Just use a simple NDS extraction tool to obtain the files. The fumens are stored in "**data\Sound**" (.dsb files)
-## Others
+## Others-
 A simple NDS extraction tool can extract the files, but there is a further "DATA.000" files storing all the useful information. So the tool cannot be used to obtain the fumens. To fully extract the data, you can also use 
 [this](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/rom_tool).<br>
 The fumens are stored in "**data.000\siren**" (s14 extension)<br>
