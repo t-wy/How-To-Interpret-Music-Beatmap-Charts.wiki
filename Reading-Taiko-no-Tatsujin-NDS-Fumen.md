@@ -47,7 +47,7 @@ The first 16 bytes are headers.<br>
 Each set of 140 bytes afterwards describes each bar of the map.<br>
 Each set 16 bytes further afterwards describes every note in the map.<br>
 Unless specified, the values below are in Little Endian (the most significant figure comes after the less one)<br>
-Some basic ideas come from [here](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/).<br>
+Some basic ideas come from [taiko_no_tatsujin_ds_custom_songs](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/) and [Fumen Viewer](https://sites.google.com/site/kairera0467/index/jiro/dataextract/note).<br>
 ## Header
 The Header (16 Bytes) is composed of these things, telling about the numbers involved in this sheet.<br>
 `<bar_count><offset><size><split>`<br>
