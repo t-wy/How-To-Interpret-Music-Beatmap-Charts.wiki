@@ -13,7 +13,7 @@
 -- [How to read the fumen](#how-to-read-the-fumen)<br>
 ---- [File name](#file-name)<br>
 ---- [File format](#file-format)<br>
----- [Headers](#headers)<br>
+---- [Header](#header)<br>
 ---- [Bars](#bars)<br>
 ---- [Notes](#notes)<br>
 -- [References](#references)<br>
