@@ -1,6 +1,7 @@
 **This is not complete. If you can find any match of any other parameters with other properties, welcome to give suggestions.**<br>
-**This may not be applicable with Wii, PSP, Mobile Apps, etc., so don't rely on this post completely.**
-**As this is not complete, there is still not applicable to modify and to repack again.**
+**This may not be applicable with Wii, PSP, Mobile Apps, etc., so don't rely on this post completely.**<br>
+<s>**As this is not complete, there is still not applicable to modify and to repack again.**</s><br>
+**This is a complete guide now and can be used for NDS fumens.**
 # Contents
 -- [Background Information](#background-information)<br>
 -- [How to obtain the fumen](#how-to-obtain-the-fumen)<br>
@@ -37,7 +38,7 @@ The file name is composed of some parts.<br>
 * `_m`: Master = Oni(おに・鬼)
 `<extra>`: For some fumens, there are split fumens (譜面分岐) for a single difficulty. Therefore, there are different `difficulty` code corresponding to these fumens.<br>
 **The only fumen with extra parameter in NDS is butou8's(百鬼夜行's) Oni fumen**
-* ``: No Split・分岐譜面なし（分岐譜面があるとき、普通譜面を付いた全譜面です）(When there is split fumen, the whole fumen with Futsuu Fumen route is displayed here.)
+* ``: No Split・分岐譜面なし（分岐譜面があるとき、普通譜面を付いた全譜面です）(When there is split fumen, the whole fumen with Futsuu Fumen route is displayed here.) There can also be split fumen in this file without the below files.
 * `_e`: Futsuu Fumen・普通譜面
 * `_o`: Kurouto Fumen・玄人譜面
 * `_k`: Tatsujin Fumen・達人譜面
@@ -56,19 +57,27 @@ The Header (16 Bytes) is composed of these things, telling about the numbers inv
 `<split>` (4 Bytes): specifying if split fumen exist.<br>
 ## Bars
 Each bar (140 Bytes) consists of simple details with pointers specifying the location where the notes are.<br>
-`<p0><p1><p2>...<p33><p34>`<br>
-`<p0>` (4 Bytes): the start time of the bar.<br>
-`<p1>`  (4 Bytes, the 4th to 7th Byte): The tempo (in BPM) of the bar in float (single), should keep the same in each bar 
-`<p3>`  (4 Bytes, the 12th to 15th Byte): If that bar is in go-go-time.<br>
-`<p17>`  (4 Bytes, the 68th to 71th Byte): specifying the location where the notes in this bar start.<br>
-`<p18>`  (4 Bytes, the 72th to 76th Byte): specifying the number of notes in the bar.<br>
+`<p0><p1><p2>...<p33><p34>` (all 4 bytes)<br>
+`<p0>`: the start time of the bar (in ms). (The time it appears at the right. The actual time should have 240000/BPM added to it)<br>
+`<p1>`: The tempo (in BPM) of the bar in float (single), should keep the same in each bar if the tempo has not been changed. (a bar, no matter what BPM it is, occupy the screen (from the hitting point to the right edge) in 4 beats)<br>
+`<p2>`: specifying whether the bar line should be drawn. (if it is not drawn, you can recognize the bar as an extension to the previous bar)<br>
+`<p3>`: If that bar is in go-go-time.<br>
+`<p4>`: If that bar has any item (usually branch start).<br>
+`<p5>~<p10>`: (for split fumen) the condition to go the kurouto/tatsujin fumen in terms of the sum of hit. (a simple note = 20, a renda = 30) (order: (from fuutsu to kurouto, from fuutsu to tatsujin, stay in kurouto, from kurouto to tatsujin, from tatsujin to kurouto, stay in tatsujin))<br>
+`<p11>~<p16>`: scroll rate (NDS machine use scroll times bpm as the overall moving speed, while other machine only use the bpm) (the order comes as (1P fuutsu, 1P kurouto, 1P tatsujin, 2P fuutsu, 2P kurouto, 2P tatsujin))<br>
+`<p17>~<p34>`: split into 6 tracks as `<t1>~<t6>`, each track contains 3 parts representing in the order same as the above (scroll rate): <br>
+`<note_offset><note_count><note_left>`<br>
+`<note_offset>`: specifying the location where the notes in this bar start. (As 1 note occupies 16 bytes (see below), the actual position can be calculated as <offset>(in the header) + 16 * <note_offset>)<br>
+`<note_offset>`: specifying the number of notes in the bar.<br>
+`<note_left>`: specifying the number of notes left in this track.<br>
+
 ## Notes
 Following bars, each notes (16 Bytes) has detail about a single note.
 `<id><offset><amount><time>`<br>
 `<id>` (4 Bytes): specifying the type of notes (see ref1 below)<br>
-`<offset>` (4 Bytes, in big-endian): specifying the actual time of the notes in the bar, where a bar is represented in 30000000_16<br>
+`<offset>` (4 Bytes): specifying the actual time of the notes in the bar, should be no more than 48 (4 beats), the actual time = <the actual starttime of the bar> + 5000 * <offset> / <bpm of the bar><br>
 `<amount>` (4 Bytes, should use unsigned integer to store): specifying how many times a note has to be hit (for rendas)<br>
-`<time>` (4 Bytes): unknown, should be somehow related to the time limit of rendas<br>
+`<time>` (4 Bytes): Record the time limit of a slider note (rendas) (in ms)<br>
 # References
 ## Ref1: Note id:
 `1`: Small Red, with Don (ドン) as the text below it.<br>
