@@ -11,7 +11,7 @@ More to be added soon...<br>
 ## Text Format
 Osu!<br>
 スクフェス （LLSIF・SIF。Lovelive! School Idol Festival）<br>
-デレステ （Deresute・CGSS。Idolm@ster Cinderella Girls Starlight Stage)<br>
+[デレステ （Deresute・CGSS。Idolm@ster Cinderella Girls Starlight Stage)](Reading-CGSS-Fumen)<br>
 Deemo<br>
 More to be added soon...<br>
 
