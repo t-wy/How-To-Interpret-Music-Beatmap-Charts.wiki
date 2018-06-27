@@ -9,10 +9,11 @@ More to be added soon...<br>
 
 # Beatmap File
 ## Text Format
-Osu!<br>
+[Osu!](Reading-Osu-Beatmap)<br>
 スクフェス （LLSIF・SIF。Lovelive! School Idol Festival）<br>
 [デレステ （Deresute・CGSS。Idolm@ster Cinderella Girls Starlight Stage)](Reading-CGSS-Fumen)<br>
-Deemo<br>
+[ときめきアイドル](Reading-Tokidoru-Fumen)<br>
+[Deemo](Reading-Deemo-Fumen)<br>
 More to be added soon...<br>
 
 ## Binary Format
