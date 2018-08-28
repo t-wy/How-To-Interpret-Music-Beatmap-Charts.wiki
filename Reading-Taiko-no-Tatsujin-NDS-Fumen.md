@@ -50,7 +50,8 @@ The file name is composed of some parts.<br>
 * `_e`: Easy = Kantan(かんたん・簡単)
 * `_n`: Normal = Futsuu(ふつう・普通)
 * `_h`: Hard = Muzukashi(むずかしい・難しい)
-* `_m`: Master = Oni(おに・鬼)<br>
+* `_m`: Master = Oni(おに・鬼)
+
 `<extra>`: For some fumens, there are split fumens (譜面分岐) for a single difficulty. Therefore, there are different `difficulty` code corresponding to these fumens. (However, some fumens with split part still shares the same file, so it is not a good idea to determine whether a fumen has split parts by its filename.)<br>
 **The only fumen with extra parameter in NDS is butou8's(百鬼夜行's) Oni fumen**
 * ``: No Split・分岐譜面なし（分岐譜面があるとき、普通譜面を付いた全譜面です）(When there is split fumen, the whole fumen with Futsuu Fumen route is displayed here.) There can also be split fumen in this file without the below files.
@@ -83,11 +84,11 @@ Each bar (140 Bytes) consists of simple details with pointers specifying the loc
 `<p17>~<p34>`: split into 6 tracks as `<t1>~<t6>`, each track contains 3 parts representing in the order same as the above (scroll rate): <br>
 `<note_offset><note_count><note_left>`<br>
 `<note_offset>`: specifying the location where the notes in this bar start. (As 1 note occupies 16 bytes (see below), the actual position can be calculated as `<offset>(in the header) + 16 * <note_offset>`)<br>
-`<note_offset>`: specifying the number of notes in the bar.<br>
+`<note_count>`: specifying the number of notes in the bar.<br>
 `<note_left>`: specifying the number of notes left in this track.<br>
 
 ## Notes
-Following bars, each notes (16 Bytes) has detail about a single note.
+Following bars, each notes (16 Bytes) has detail about a single note.<br>
 `<id><offset><amount><time>`<br>
 `<id>` (4 Bytes): specifying the type of notes (see ref1 below)<br>
 `<offset>` (4 Bytes): specifying the actual time of the notes in the bar, should be no more than 48 (4 beats),<br>
