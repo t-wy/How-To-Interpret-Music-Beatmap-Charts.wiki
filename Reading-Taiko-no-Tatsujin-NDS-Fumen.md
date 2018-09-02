@@ -33,7 +33,7 @@ A simple NDS extraction tool can extract the files, but there is a further "DATA
 The fumens are stored in "**data.000\fumen**" (sht files (without extension))
 # How to obtain the music
 ## ドロロン one-
-Just use a simple NDS extraction tool to obtain the files. The fumens are stored in "**data\Sound**" (.dsb files)
+Just use a simple NDS extraction tool to obtain the files. The music files are stored in "**data\Sound**" (.dsb files)
 ## Others-
 A simple NDS extraction tool can extract the files, but there is a further "DATA.000" files storing all the useful information. So the tool cannot be used to obtain the fumens. To fully extract the data, you can also use 
 [this](https://github.com/oct0xor/taiko_no_tatsujin_ds_custom_songs/tree/master/rom_tool).<br>
