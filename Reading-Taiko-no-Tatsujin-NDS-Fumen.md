@@ -1,4 +1,4 @@
-**This is not complete. If you can find any match of any other parameters with other properties, welcome to give suggestions.**<br>
+<s>**This is not complete. If you can find any match of any other parameters with other properties, welcome to give suggestions.**</s><br>
 **This may not be applicable with Wii, PSP, Mobile Apps, etc., so don't rely on this post completely.**<br>
 <s>**As this is not complete, there is still not applicable to modify and to repack again.**</s><br>
 **This is a complete guide now and can be used for NDS fumens.**
