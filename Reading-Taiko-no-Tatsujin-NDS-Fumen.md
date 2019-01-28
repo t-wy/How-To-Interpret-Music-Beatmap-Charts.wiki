@@ -74,7 +74,7 @@ The Header (16 Bytes) is composed of these things, telling about the numbers inv
 ## Bars
 Each bar (140 Bytes) consists of simple details with pointers specifying the location where the notes are.<br>
 `<p0><p1><p2>...<p33><p34>` (all 4 bytes)<br>
-`<p0>`: the start time of the bar (in ms). (The time it appears at the right. The actual time should have 240000/BPM added to it)<br>
+`<p0>`: the start time of the bar (in ms, single). (The time it appears at the right. The actual time should have 240000/BPM added to it)<br>
 `<p1>`: The tempo (in BPM) of the bar in float (single), should keep the same in each bar if the tempo has not been changed. (a bar, no matter what BPM it is, occupy the screen (from the hitting point to the right edge) in 4 beats)<br>
 `<p2>`: specifying whether the bar line should be drawn. (if it is not drawn, you can recognize the bar as an extension to the previous bar)<br>
 `<p3>`: If that bar is in go-go-time.<br>
