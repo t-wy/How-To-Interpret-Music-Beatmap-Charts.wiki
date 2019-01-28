@@ -88,7 +88,7 @@ Each bar (140 Bytes) consists of simple details with pointers specifying the loc
 `<note_left>`: specifying the number of notes left in this track.<br>
 
 ## Notes
-Following bars, each notes (16 Bytes) has detail about a single note.<br>
+Following bars, each notes (16 Bytes) has detail about a single note. (All 4-byte integer)<br>
 `<id><offset><amount><time>`<br>
 `<id>` (4 Bytes): specifying the type of notes (see ref1 below)<br>
 `<offset>` (4 Bytes): specifying the actual time of the notes in the bar, should be no more than 48 (4 beats),<br>
