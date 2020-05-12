@@ -1,2 +1,1 @@
-**Now the directly downloaded files from the server are in lz4 format, if there is any way to docompress it, please notify me.**<br>
-**Now directly downloading sound data (サウンドデータ管理) from setting(menu: メニュー) will only download the sound but not the fumen needed. If you wish to get the fumen, you have to play the map at least once.**<br>
+ 
