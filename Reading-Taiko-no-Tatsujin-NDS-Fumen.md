@@ -54,7 +54,7 @@ The file name is composed of some parts.<br>
 
 `<extra>`: For some fumens, there are split fumens (譜面分岐) for a single difficulty. Therefore, there are different `difficulty` code corresponding to these fumens. (However, some fumens with split part still shares the same file, so it is not a good idea to determine whether a fumen has split parts by its filename.)<br>
 **The only fumen with extra parameter in NDS is butou8's(百鬼夜行's) Oni fumen**
-* ``: No Split・分岐譜面なし（分岐譜面があるとき、普通譜面を付いた全譜面です）(When there is split fumen, the whole fumen with Futsuu Fumen route is displayed here.) There can also be split fumen in this file without the below files.
+* ` `: No Split・分岐譜面なし（分岐譜面があるとき、普通譜面を付いた全譜面です）(When there is split fumen, the whole fumen with Futsuu Fumen route is displayed here.) There can also be split fumen in this file without the below files.
 * `_e`: Futsuu Fumen・普通譜面
 * `_o`: Kurouto Fumen・玄人譜面
 * `_k`: Tatsujin Fumen・達人譜面
