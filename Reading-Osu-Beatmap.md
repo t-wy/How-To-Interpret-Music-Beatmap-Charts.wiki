@@ -1,0 +1,1 @@
+Reference: [.osu (file format) - osu! wiki](https://osu.ppy.sh/wiki/en/Client/File_formats/Osu_%28file_format%29)
