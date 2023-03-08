@@ -1,4 +1,4 @@
-Welcome to the How To Interpret Music/Beatmap/Fumen wiki!
+Welcome to the How To Interpret Music/Beatmap/Charts wiki!
 
 Here are the current file formats included:<br>
 
@@ -14,7 +14,7 @@ More to be added soon...<br>
 [デレステ （Deresute・CGSS。Idolm@ster Cinderella Girls Starlight Stage)](Reading-CGSS-Fumen)<br>
 [ときめきアイドル (Not finished)](#Reading-Tokidoru-Fumen)<br>
 [Deemo (Not finished)](#Reading-Deemo-Fumen)<br>
-[プロセカ (Proseka・PRSK・PJSK。Project Sekai: Colorful Stage! feat. Hatsune Miku)](Reading-Proseka-Fumen)<br>
+[プロセカ (Proseka・PRSK・PJSK。Project Sekai: Colorful Stage! feat. Hatsune Miku)](Reading-Proseka-Charts)<br>
 More to be added soon...<br>
 
 ## Binary Format
