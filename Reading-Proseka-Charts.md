@@ -8,5 +8,5 @@ About .sus format used in プロセカ (originally used in Chunithm):
 
 About how Proseka processes different note types:
 - [【プロセカ解説】上達への近道！！プロセカのノーツの仕様を徹底解説！(仕様解説リメイク)](https://youtu.be/TFUDObtF-q8)
-- [Project SEKAI 自制谱面教程(Ched)](https://www.bilibili.com/read/cv14202086/)
+- [Project SEKAI 自制谱面教程(Ched)](https://www.bilibili.com/read/cv14202086/) ("No republish" stated in the page)
 - [Source Code of Sonolus PJSekai Engine](https://github.com/NonSpicyBurrito/sonolus-pjsekai-engine/tree/master/src/lib/sus)
