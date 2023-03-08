@@ -12,8 +12,9 @@ More to be added soon...<br>
 [Osu!](Reading-Osu-Beatmap)<br>
 スクフェス （LLSIF・SIF。Lovelive! School Idol Festival）<br>
 [デレステ （Deresute・CGSS。Idolm@ster Cinderella Girls Starlight Stage)](Reading-CGSS-Fumen)<br>
-[ときめきアイドル](Reading-Tokidoru-Fumen)<br>
-[Deemo](Reading-Deemo-Fumen)<br>
+[ときめきアイドル (Not finished)](#Reading-Tokidoru-Fumen)<br>
+[Deemo (Not finished)](#Reading-Deemo-Fumen)<br>
+[プロセカ (Proseka・PRSK・PJSK。Project Sekai: Colorful Stage! feat. Hatsune Miku)](#Reading-Proseka-Fumen)<br>
 More to be added soon...<br>
 
 ## Binary Format
