@@ -1,11 +1,17 @@
 Draft:
+
 CSV Fields:
+
 Normal Charts:
+
 `id,sec,type,startPos,finishPos,status,sync,groupId`
+
 Witch charts
+
 `id,sec,type,startPos,finishPos,status,sync,groupId,visible,size,distance`
 
 Types:
+```
 1 - Single Note
   Status 0 - Tap
   Status 1 - Flick Left
@@ -25,10 +31,14 @@ Types:
   Grand Status - Note Width
 8 - Damage (Witch)
 9 - Special Notes (Just for visual effects) (Witch)
+```
 
 Pos:
+
 1-based
+
 finishPos: Actual Position of the Notes
+
 startPos: Position of the Notes when they appear on top
 
 Sync: Parallel Note Indicator
@@ -36,6 +46,7 @@ Sync: Parallel Note Indicator
 Size (By default empty)
 
 Visible (By default empty)
+
 Visible < 0: Fade out (Not counted towards combo)
 
 Distance (By default same as sec)
