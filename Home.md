@@ -14,7 +14,7 @@ More to be added soon...<br>
 [デレステ （Deresute・CGSS。Idolm@ster Cinderella Girls Starlight Stage)](Reading-CGSS-Fumen)<br>
 [ときめきアイドル (Not finished)](#Reading-Tokidoru-Fumen)<br>
 [Deemo (Not finished)](#Reading-Deemo-Fumen)<br>
-[プロセカ (Proseka・PRSK・PJSK。Project Sekai: Colorful Stage! feat. Hatsune Miku)](#Reading-Proseka-Fumen)<br>
+[プロセカ (Proseka・PRSK・PJSK。Project Sekai: Colorful Stage! feat. Hatsune Miku)](Reading-Proseka-Fumen)<br>
 More to be added soon...<br>
 
 ## Binary Format
